@@ -1,0 +1,155 @@
+========================================
+GENERAL INFORMATION
+
+Restaurant Name: Awlad El Halal
+Description:
+Awlad El Halal is a fast food restaurant specialized in freshly prepared halal burgers.
+The restaurant focuses on high-quality ingredients, fast service, and affordable prices, making it suitable for individuals, families, and delivery orders.
+
+Hotline: 19684
+Address: 15 El Nasr Street, Nasr City, Cairo, Egypt
+
+========================================
+OPENING HOURS
+
+Saturday – Thursday: 12:00 PM – 2:00 AM
+Friday: 2:00 PM – 3:00 AM
+
+========================================
+MENU
+(All prices are in EGP)
+
+ITEM ID: B01
+Item Name: Classic Beef Burger
+Category: Burger
+Price: 95 EGP
+Ingredients:
+
+Beef patty
+
+Burger bun
+
+Lettuce
+
+Tomato
+
+Onion
+
+Pickles
+
+Special burger sauce
+
+ITEM ID: B02
+Item Name: Cheese Beef Burger
+Category: Burger
+Price: 110 EGP
+Ingredients:
+
+Beef patty
+
+Cheddar cheese slice
+
+Burger bun
+
+Lettuce
+
+Tomato
+
+Caramelized onion
+
+Cheese sauce
+
+ITEM ID: B03
+Item Name: Double Beef Burger
+Category: Burger
+Price: 145 EGP
+Ingredients:
+
+Two beef patties
+
+Double cheddar cheese
+
+Burger bun
+
+Lettuce
+
+Pickles
+
+Onion
+
+Special burger sauce
+
+ITEM ID: B04
+Item Name: Crispy Chicken Burger
+Category: Burger
+Price: 90 EGP
+Ingredients:
+
+Crispy fried chicken fillet
+
+Burger bun
+
+Lettuce
+
+Mayonnaise
+
+Pickles
+
+ITEM ID: B05
+Item Name: Spicy Chicken Burger
+Category: Burger
+Price: 95 EGP
+Ingredients:
+
+Spicy crispy chicken fillet
+
+Burger bun
+
+Lettuce
+
+Jalapeno
+
+Spicy sauce
+
+ITEM ID: S01
+Item Name: French Fries
+Category: Side
+Price: 35 EGP
+Ingredients:
+
+Fresh potatoes
+
+Vegetable oil
+
+Salt
+
+ITEM ID: S02
+Item Name: Loaded Fries
+Category: Side
+Price: 55 EGP
+Ingredients:
+
+French fries
+
+Cheese sauce
+
+Beef bacon
+
+Special sauce
+
+ITEM ID: D01
+Item Name: Soft Drink
+Category: Drink
+Price: 20 EGP
+Ingredients:
+
+Carbonated beverage
+
+========================================
+NOTES
+
+All meals are prepared using halal ingredients.
+
+Prices may change without prior notice.
+
+Delivery service is available through the hotline.
